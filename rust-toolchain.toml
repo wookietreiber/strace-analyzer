@@ -1,5 +1,5 @@
 [toolchain]
-channel = "1.100"
+channel = "1.101"
 components = [
   "rustc",
   "cargo",
